@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>a_star</title>
+</head>
+
+<body>
+  <div id="app">
+    <div id="field"></div>
+    <div id="inputs">
+      <div class="cell-bar">
+        <div class="cell-in-bar" data-type="grass" data-color="green"></div>
+        <div class="cell-in-bar" data-type="start" data-color="white"></div>
+        <div class="cell-in-bar" data-type="finish" data-color="goldenrod"></div>
+        <div class="cell-in-bar" data-type="wall" data-color="red"></div>
+        <div class="cell-in-bar" data-type="water" data-color="#66F"></div>
+      </div>
+      <form>
+        <custom-input name="speed" label="Скорость (секунды)" placeholder="1" type="number" min="0"></custom-input>
+        <!-- <custom-input name="field-width" label="Ширина" placeholder="0" type="number" min="0"></custom-input> -->
+        <custom-input input-style="background-color: rgb(37, 164, 255);" name="start" value="Старт" type="submit" ></custom-input>
+      </form>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

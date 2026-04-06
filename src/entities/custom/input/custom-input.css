@@ -1,0 +1,53 @@
+:host {
+    display: block;
+    position: relative;
+    margin-top: 1em;
+
+    --padding-left: 1em;
+    --background-color: rgb(59, 59, 59);
+}
+label {
+    display: flex;
+    flex-direction: column;
+
+    cursor: text;
+    color: gray;
+}
+span[active="true"] {
+    color: whitesmoke;
+    transform: translateY(-90%);
+    padding: .1em;
+    border-radius: 10px;
+    font-size: 70%; 
+    border: gray 3px solid;
+}
+span:not([active="true"]) {
+    color: white;
+}
+span {
+    background-color: var(--background-color);
+    transition: all .1s ease;   
+    position: absolute;
+    top: .2em;
+    left: var(--padding-left)
+}
+input {
+    background-color: var(--background-color);
+    color-scheme: dark;
+    border-radius: 1em;
+    /* padding: 1.5em .5em .5em .5em; */
+    padding: .2em var(--padding-left);
+    font-size: 1em;
+    outline: none;
+    border: none;
+}
+input[type="submit"] {
+    cursor: pointer;
+
+    &:hover {
+        filter: brightness(105%);
+    }
+    &:active {
+        filter: brightness(110%)
+    }
+}
